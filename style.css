@@ -245,6 +245,17 @@ main.reader { max-width: var(--readingw); margin: 0 auto; padding: 42px 24px 112
 .editorial-notes h2 { font-family: var(--font-serif-ja); font-size: 24px; font-weight: 500; }
 .editorial-notes li { margin: 10px 0; }
 .editorial-notes [lang="en"] { font-family: var(--font-ui); color: var(--ink-secondary); }
+.close-reading { padding-top: 16px; padding-bottom: 18px; margin-bottom: 18px; }
+.close-reading summary { cursor: pointer; font-weight: 600; }
+.close-reading > [lang="en"], .close-reading summary [lang="en"] { display: none; }
+html[lang="en"] .close-reading > [lang="ja"], html[lang="en"] .close-reading summary [lang="ja"] { display: none; }
+html[lang="en"] .close-reading > [lang="en"] { display: block; }
+html[lang="en"] .close-reading summary [lang="en"] { display: inline; }
+.close-reading blockquote, .reading-example blockquote { margin: .8em 0; padding-inline-start: 1em; border-inline-start: 2px solid var(--hairline); overflow-wrap: anywhere; }
+.close-reading blockquote p, .reading-example blockquote p { margin: .25em 0; }
+.reading-example { margin-block: 22px; }
+.reading-example h3 { font-family: var(--font-serif-ja); font-weight: 600; }
+.first-read a { white-space: nowrap; }
 html[lang="en"] .work-head h1 { letter-spacing: 0; font-family: var(--font-serif-en); }
 html[lang="en"] .hero h1 { letter-spacing: -.02em; }
 html[lang="en"] .hero-title-line { white-space: normal; }

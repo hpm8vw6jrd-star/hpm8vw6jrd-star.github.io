@@ -66,8 +66,8 @@
     if (document.body.classList.contains('reader-page')) {
       var cols = document.querySelector('.colophon .cols');
       if (cols) {
-        var links = Array.from(cols.querySelectorAll('a')).map(function (a) { return a.outerHTML; }).join('<br>');
-        cols.innerHTML = '<div><strong>Source and rights</strong><br>' + links + '<br>Public-domain source; see the work credits above for the edition.</div><div><strong>Japanese translation</strong><br>Newly prepared for Taiyaku Bunko with AI assistance. Suggestions and corrections are welcome via the About page.</div>';
+        var links = Array.from(cols.querySelectorAll('a[target="_blank"]')).map(function (a) { return a.outerHTML; }).join('<br>');
+        cols.innerHTML = '<div><strong>Source and rights</strong><br>' + links + '<br>Public-domain original; see the work credits above for the edition.</div><div><strong>Japanese translation</strong><br>Newly prepared for Taiyaku Bunko. <a href="en/about.html#translation">Translation policy and corrections</a>.</div>';
       }
     }
   });

@@ -26,7 +26,7 @@
     return esc(UI.english ? 'Source' : s.label) + ": " + esc(s.who) +
       '（<a href="' + s.url + '" target="_blank" rel="noopener">' + esc(UI.english ? (s.viaEn || 'Source text') : s.via) + '</a>）';
   });
-  creditLines.push(tr("日本語訳: 本サイト（AIの支援により作成）", "Japanese translation: Taiyaku Bunko (prepared with AI assistance)"));
+  creditLines.push(tr('日本語訳: 対訳文庫 · <a href="about.html#translation">翻訳方針</a>', 'Japanese translation: Taiyaku Bunko · <a href="en/about.html#translation">Translation policy</a>'));
   document.getElementById("work-head").innerHTML =
     '<div class="eyebrow">' + esc(B.originalTitle || "") +
       (B.englishTitle && B.englishTitle !== B.originalTitle ? " &nbsp;·&nbsp; " + esc(B.englishTitle) : "") + '</div>' +
